@@ -6,8 +6,8 @@
 |---|---|---|
 | Technical checks, rendering, report | none (code and templates) | US$ 0 |
 | AI sample: ChatGPT, Perplexity, Claude | each engine's API | per run: tokens plus search fees |
-| Google AI Overviews / AI Mode | a SERP data provider | per query |
-| My review of the result | interactive session | outside the per-scan cost |
+| Google AI Overviews | a SERP data provider | per query |
+| My check of a result, if I do one afterwards | interactive session | outside the per-scan cost |
 
 ## Estimate first
 

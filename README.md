@@ -10,10 +10,10 @@ Case study on the operating model: [pablodpavon.com/proyectos/ai-systems-operati
 
 A business enters its website. A few minutes later it gets a result page with two parts:
 
-- what its site is missing for AI crawlers and AI search (21 automated checks in the free scan);
+- what its site is missing for AI crawlers and AI search (62 automated checks in the free scan);
 - what AI assistants actually answer when a customer asks about its type of business, in its market: whether the business is named, cited or missing, and who shows up instead.
 
-It is an open beta. Every result is reviewed by me before it counts.
+It has been open to the public since October 2026. The free result is automatic: no person checks it before it is shown. I get a control copy of every scan, so I can check a result afterwards.
 
 ## Architecture, at a high level
 

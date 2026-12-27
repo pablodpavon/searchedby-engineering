@@ -1,6 +1,6 @@
 # Languages and native review
 
-The interface is in English, Spanish, German and Hebrew, and each market is asked questions in its own language. Nobody on the project is a native speaker of German or Hebrew, so the process assumes my own judgement is useless there.
+The interface is in English, Spanish, German and Hebrew, and each market is asked questions in its own language. When I set up this process, nobody on the project was a native speaker of German or Hebrew, so it assumes my own judgement is useless there.
 
 ## 1. Corpus before glossary
 
@@ -15,7 +15,7 @@ Each term gets a choice, its alternatives, the evidence, and a confidence level 
 - Review packages are numbered questions grouped by screen, in a language the reviewer reads. One reviewer reads only Hebrew, so that package is entirely in Hebrew.
 - Answers are integrated into a new glossary version, counted ("17 confirm, 24 change, 7 doubtful" in one Hebrew round).
 - When two reviewers disagree with each other or with production, the conflicts go to me as a short list of decisions.
-- A language stays hidden until its first native review. After that, new phrases without review are listed for the next round, and I decide whether they can go out before it.
+- A language stays hidden until its first native review. After that, new phrases without review are listed for the next round, and I decide whether they can go out before it. Hebrew went live in Israel on 4 Dec 2026 that way: a native speaker is still checking the live text.
 
 ## 4. Into the code
 

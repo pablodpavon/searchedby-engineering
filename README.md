@@ -13,7 +13,7 @@ A business enters its website. A few minutes later it gets a result page with tw
 - what its site is missing for AI crawlers and AI search (62 automated checks in the free scan);
 - what AI assistants actually answer when a customer asks about its type of business, in its market: whether the business is named, cited or missing, and who shows up instead.
 
-It has been open to the public since October 2026. The free result is automatic: no person checks it before it is shown. I get a control copy of every scan, so I can check a result afterwards.
+It has been open to the public since October 2026. The free result is automatic and takes about two minutes. I get a control copy of every scan, so I can check any result.
 
 ## Architecture, at a high level
 
